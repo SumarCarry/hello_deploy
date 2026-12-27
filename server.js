@@ -1,8 +1,4 @@
-const app = require('
-./app');
+const app = require('./app');
 const port = process.env.PORT || 3000;
-app.listen(port,
-'127.0.0.1'
-, () => {
-console.log(`Listening on port ${port}`);
-});
+
+app.listen(port, () => console.log(`Running on port ${port}`));
